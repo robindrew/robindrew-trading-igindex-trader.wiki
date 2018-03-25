@@ -6,11 +6,16 @@ The IG Index Trader service provides an alternative interface to the IG Index pl
 ## Instruments
 The instruments screen allows you to locate any and all instruments available on the IG Index platform. You can search from the home page by category or locate the instrument you are interested in using the search box.
 
-***
+
 [[https://raw.githubusercontent.com/robindrew/robindrew-trading-igindex-trader/master/src/main/resources/site/igindex/trader/images/trader01.png]]
 
 ## Positions
 The positions screen allows you to see the current positions you have open and history of any recent activity on the account. Importantly it shows profit and loss for all positions!
 
-***
+
 [[https://raw.githubusercontent.com/robindrew/robindrew-trading-igindex-trader/master/src/main/resources/site/igindex/trader/images/trader02.png]]
+
+Individual positions can be selected by clicking on the *deal identifier*. The full details of the position can be viewed along with the ability to close or reduce the position.
+
+
+[[https://raw.githubusercontent.com/robindrew/robindrew-trading-igindex-trader/master/src/main/resources/site/igindex/trader/images/trader03.png]]
